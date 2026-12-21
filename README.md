@@ -42,7 +42,6 @@
 ### ✧ Artificial Intelligence
 
 - Local LLM Deployment & Quantization
-- Ollama / vLLM / Unsloth
 - AstrBot Chatbot Development
 
 ### ◈ Cyber Security
@@ -59,9 +58,9 @@
 ## 🚀 What I'm Doing / 最近在折腾什么
 
 - 📝 搭建与完善自己的个人静态博客。
-- 🤖 探索本地大模型部署与 AI 应用开发。
+- 🌟 持续学习使用C++进行算法竞赛
 - 🔐 持续学习网络空间安全相关知识。
-- 💡 将一些奇妙想法慢慢变成现实。
+- 💡 使用AI将一些奇妙想法慢慢变成现实。
 
 ---
 
